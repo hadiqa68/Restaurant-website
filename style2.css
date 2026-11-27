@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f3bfc2;
+    font-family: "Fira Sans", sans-serif;
+    overflow-x: hidden;
+}
+
+.menu {
+    width: 100%;
+    padding: 25px 5%;
+}
+
+/* Section heading */
+.menubox {
+    text-align: center;
+    font-family: "Limelight", sans-serif;
+    font-size: clamp(32px, 5vw, 45px);
+    color: #ff5da2;
+    margin: 20px 0 30px;
+}
+
+/* Cards container */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+/* Individual card */
+.card {
+    width: 100%;
+    max-width: 315px;
+    min-height: 490px;
+    background-color: white;
+    border: 2px solid #ff6fa8;
+    border-radius: 20px;
+    text-align: center;
+    padding: 30px 20px 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(255, 93, 162, 0.25);
+}
+
+/* Food name */
+.card h2 {
+    color: #ff5da2;
+    font-family: "Limelight", sans-serif;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* Image */
+.card img {
+    width: 100%;
+    max-width: 240px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* Price */
+.card h3 {
+    color: #555;
+    font-family: "Fira Sans", sans-serif;
+    font-size: 22px;
+    margin-top: auto;
+    margin-bottom: 14px;
+}
+
+/* Cart Button */
+.cart {
+    color: white;
+    background-color: #f3bfc2;
+    border: 3px solid palevioletred;
+    border-radius: 20px;
+    width: 70%;
+    min-width: 130px;
+    height: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cart:hover {
+    background-color: #ff5da2;
+    border-color: #ff5da2;
+}
+
+/* Mobile Responsive */
+@media (max-width: 500px) {
+    .menu {
+        padding: 20px 4%;
+    }
+
+    .card {
+        max-width: 100%;
+        min-height: auto;
+    }
+
+    .card img {
+        height: 210px;
+    }
+
+    .cart {
+        width: 85%;
+    }
+}

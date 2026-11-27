@@ -1,0 +1,265 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Fira Sans", Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* navbar */
+.navbar {
+    background-color: #F4C2C2;
+    color: #FF69B4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 5%;
+    font-size: 20px;
+    font-weight: bold;
+    gap: 15px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+a {
+    text-decoration: none;
+    color: #FF69B4;
+    font-family: "Fira Sans", sans-serif;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: hotpink;
+}
+
+/* welcome */
+.welcome {
+    background-color: #FFF0F5;
+    color: crimson;
+    text-align: center;
+    width: 100%;
+    min-height: 280px;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+button,
+.btn {
+    background-color: white;
+    color: palevioletred;
+    min-width: 120px;
+    padding: 8px 20px;
+    height: auto;
+    border: 2px solid #cd75a1;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover,
+.btn:hover {
+    background-color: #fe0481;
+    color: white;
+    border-color: #fe0481;
+}
+
+.order {
+    text-align: center;
+    color: hotpink;
+    font-family: "Fira Sans", sans-serif;
+    font-size: clamp(28px, 5vw, 48px);
+    background-color: plum;
+    padding: 25px 15px;
+}
+
+/* about us */
+.us {
+    color: hotpink;
+    text-align: center;
+    background-color: #F4C2C2;
+    padding: 20px 15px;
+}
+
+.about {
+    text-align: center;
+    color: crimson;
+    font-family: "Fira Sans", sans-serif;
+    background-color: hotpink;
+    min-height: 180px;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* our menu */
+.our {
+    text-align: center;
+    color: #FF69B4;
+    margin-top: 25px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    padding: 35px 5%;
+    margin-top: 20px;
+    background: #F4C2C2;
+}
+
+.card {
+    width: 100%;
+    max-width: 250px;
+    min-height: 390px;
+    background-color: white;
+    border: 2px solid palevioletred;
+    text-align: center;
+    padding: 15px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card h2 {
+    color: hotpink;
+    margin-top: 18px;
+}
+
+.card p {
+    color: black;
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+.card img {
+    width: 100%;
+    max-width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 5px;
+}
+
+.card h3 {
+    color: #555;
+    font-size: 18px;
+    margin-top: auto;
+    padding-top: 12px;
+}
+
+/* special */
+.specials {
+    background-color: peachpuff;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.special {
+    color: hotpink;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.todays {
+    color: grey;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.today {
+    color: black;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* contact */
+.contact {
+    text-align: center;
+    width: min(92%, 500px);
+    margin: 50px auto;
+    padding: 25px 15px;
+}
+
+form {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+input {
+    width: min(100%, 400px);
+    height: 40px;
+    margin-bottom: 18px;
+    padding-left: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+textarea {
+    width: min(100%, 400px);
+    height: 125px;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.btnn {
+    background-color: #f07bcb;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-weight: bold;
+    cursor: pointer;
+    min-width: 150px;
+    height: 48px;
+}
+
+/* footer */
+footer {
+    background-color: crimson;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    font-size: 16px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+        font-size: 16px;
+    }
+
+    .card {
+        max-width: 320px;
+    }
+}
